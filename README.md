@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Simon Azoulay!
 
-**Head of SEO at example.com | Builder | 360 Project Lead**
+**Head of SEO | Builder | 360 Project Lead**
 
 ---
 
