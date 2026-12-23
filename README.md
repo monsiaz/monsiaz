@@ -1,55 +1,27 @@
-# 👋 Hello, I'm Simon Azoulay!
+<p>
+  <a href="https://azcode.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+      <img src="assets/header-light.svg" alt="Azcode" width="100%">
+    </picture>
+  </a>
+</p>
 
-**Head of SEO | Builder | 360 Project Lead**
+**Simon Azoulay, product & agentic engineer.** I design software, build it with AI agents under review, and run it in production.
 
----
+Custom software shipped end to end. Data sites with pages generated from a database. An iOS app that runs language models on the phone. SEO tooling. The hosting under them: a VPS behind Caddy, PostgreSQL, blue/green deploys.
 
-## About Me
+## Projects
 
-Head of SEO, builder, and end-to-end project lead. I drive SEO strategy and ship the tools to execute it.
+- **[OnDeviceAI](https://github.com/monsiaz/ondevice_ai)**: iOS chat app, inference on the device, no account, no server. Swift 6, SwiftUI, MLX Swift, Foundation Models. 18 open models in the catalogue, 833 unit tests (20 December 2026). [ondevice.azcode.tech](https://ondevice.azcode.tech)
+- **[Insiders Trades](https://github.com/monsiaz/insiders-trades-showcase)**: insider filings read every day from the regulators of 46 markets, in one format. Next.js 16, Prisma, PostgreSQL. 9,968,835 filings since 2000 (site figure, 20 December 2026). [insiders-trades.com](https://insiders-trades.com)
+- **[The Grid](https://github.com/monsiaz/the-grid-showcase)**: site of a motorsport agency in 7 languages. Next.js 16, Payload 3, PostgreSQL. Google clicks per month: 195 in June 2026, 380 in November 2026 (Search Console). [thegrid.agency](https://www.thegrid.agency)
 
-From keyword architecture to automation pipelines, from technical audits to full-stack web platforms — I own the full cycle. At Superprof I scaled organic from 100K to 25M monthly visits. one of France's 20 fastest-growing companies (Les Échos).
+## SEO tools
 
-Over time I stopped waiting for the right tool to exist and started building it myself. I like things that are fast, clean, and actually ship.
+- **[lighthouse-bench-action](https://github.com/monsiaz/lighthouse-bench-action)**: GitHub Action in Python. Runs Lighthouse on a list of URLs and fails the CI under a score threshold. [lighthouse-bench.azcode.tech](https://lighthouse-bench.azcode.tech)
+- **[seo-similarity](https://github.com/monsiaz/sbert_similars_articles)**: Python package and CLI. Finds near-duplicate articles with SBERT embeddings. [seo-similarity.azcode.tech](https://seo-similarity.azcode.tech)
+- **[sitemap checker](https://github.com/monsiaz/sitemap_checker_and_submit)**: Python script on the Search Console API. Walks a sitemap index and resubmits broken or pending sitemaps. [sitemap-checker.azcode.tech](https://sitemap-checker.azcode.tech)
+- **[index checker](https://github.com/monsiaz/check_and_submit_pages_to_index)**: Python script on the URL Inspection and Indexing APIs. Checks a sitemap's URLs and requests indexing of the missing ones. [index-checker.azcode.tech](https://index-checker.azcode.tech)
 
----
-
-## 🔧 What I Do Best
-
-- **SEO Strategy & Execution** — keyword research, content architecture, technical audits, performance tuning at scale
-- **Building SEO tooling** — custom Python scripts for crawling, indexing automation, similarity detection, content scoring
-- **Automation & AI tools** — content pipelines, NLP post-processing, semantic classification, model benchmarking
-- **Full-stack web** — custom static site generators, serverless APIs, back-office from scratch (auth, Postgres, Edge middleware)
-- **Financial data** — algorithmic trading bots, regulatory filings scrapers, automated financial analysis
-- **Team leadership** — SEO managers, developers, content strategists across multiple markets and languages
-
----
-
-## 🛠️ Stack
-
-- **Languages** — Python · TypeScript · JavaScript · SQL
-- **AI / NLP** — LLM APIs · SBERT · Sentence Transformers · NLP pipelines
-- **Web** — Vanilla JS · Vercel (Edge Functions + Serverless) · Neon Postgres · GitHub Actions
-- **SEO tools** — Screaming Frog · Ahrefs · SEMrush · Majestic · SeObserver · Search Console API
-- **Data** — Google Analytics 4 · Pandas · Google Sheets API · Lighthouse · Grafana
-
----
-
-## 🚀 Highlights
-
-- **Superprof** — Scaled SEO from 100K to 25M monthly visits. One of France's 20 fastest-growing companies (Les Échos).
-- **example.com** — Built the SEO strategy from scratch, integrating programmatic content, technical architecture, and data pipelines.
-- **Custom static site generator** — 9 000+ lines of Python, 350+ pages, 9 languages, JSON-LD structured data, multilingual hreflang clusters, immutable asset caching.
-- **Content automation pipelines** — production pipelines generating and translating articles at scale, with NLP post-processing and internal link injection.
-- **Financial tooling** — AMF insider-trade tracker (TypeScript), Binance trading bot, automated airline financial analysis.
-
----
-
-## 💡 Why I'm Here
-
-I believe the best SEOs are the ones who can build. I'm here to share tools, explore what's possible with automation and data, and collaborate with people who like to ship things that work.
-
----
-
-**📫 Connect:**
-[LinkedIn](https://www.linkedin.com/in/simonazoulayseoparisbiarritz) · [Email](mailto:s.azoulay@azcode.tech) · [Calendly](https://calendly.com/simon-azoulay-pro)
+[azcode.tech](https://azcode.tech), [s.azoulay@azcode.tech](mailto:s.azoulay@azcode.tech)
