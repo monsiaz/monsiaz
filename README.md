@@ -7,9 +7,7 @@
   </a>
 </p>
 
-**Simon Azoulay, product & agentic engineer.** I design software, build it with AI agents under review, and run it in production.
-
-Custom software shipped end to end. Data sites with pages generated from a database. An iOS app that runs language models on the phone. SEO tooling. The hosting under them: a VPS behind Caddy, PostgreSQL, blue/green deploys.
+**Simon Azoulay, product & agentic engineer.** Custom software shipped end to end. Data sites with pages generated from a database. An iOS app that runs language models on the phone. SEO tooling. The hosting under them: a VPS behind Caddy, PostgreSQL, blue/green deploys.
 
 ## Projects
 
